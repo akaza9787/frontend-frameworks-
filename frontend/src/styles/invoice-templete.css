@@ -1,0 +1,18 @@
+ :root {
+  --primary-color: #0b5cff;
+  --accent-color: #333;
+  --font-family: "Inter", sans-serif;
+  --card-bg: #fff;
+}
+
+.invoice-template {
+  font-family: var(--font-family);
+  color: var(--accent-color);
+  padding: 20px;
+  background: linear-gradient(180deg, #fff, #f8f9fb);
+  width: 800px;
+}
+
+.invoice-template .header { display:flex; justify-content:space-between; align-items:center; }
+.invoice-template table { width:100%; border-collapse: collapse; margin-top: 16px; }
+.invoice-template table .items th, .invoice-template table .items td { border: 1px solid #e6e6e6; padding:8px; }
